@@ -1,0 +1,2 @@
+Welcome to the SQL_project wiki!
+![930ba21f-2b91-4a42-83a7-a745a36bcf9d](https://github.com/grizzlypuma/SQL_project/assets/15256445/46aeaf7c-01aa-4410-ab7d-1241dac03217)
